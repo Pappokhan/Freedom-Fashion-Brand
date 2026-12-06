@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('ff-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Contact — Freedom Fashion Brand</title>
+  <meta name="description" content="Contact Freedom Fashion Brand at Yakub Ali Master Tower, Mawna Chowrasta, Sreepur, Gazipur. Call 01318-564822 or message us on Messenger." />
+  <meta name="theme-color" content="#efeeeb" />
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="contact">
+
+<main>
+  <section class="page-hero">
+    <div class="glow g1"></div><div class="glow g2"></div>
+    <div class="container">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span>Contact</span></nav>
+      <h1>Let's <span class="gradient-text">talk</span></h1>
+      <p>Orders, sizes, bulk or custom designs: we usually reply within minutes.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:clamp(32px,5vw,56px)">
+    <div class="container">
+      <div class="contact-cards">
+        <a href="tel:+8801318564822" class="c-card reveal">
+          <div class="f-icon" style="--c:#4DB042">📞</div><small>Phone</small><strong>01318-564822</strong>
+        </a>
+        <a href="mailto:jm.jonayedmirdha06@gmail.com" class="c-card reveal">
+          <div class="f-icon" style="--c:#E3292E">✉️</div><small>Email</small><strong>jm.jonayedmirdha06@gmail.com</strong>
+        </a>
+        <a href="#" target="_blank" rel="noopener" class="c-card js-facebook reveal">
+          <div class="f-icon" style="--c:#03A4E8">💬</div><small>Facebook &amp; Messenger</small><strong>Freedom Fashion Brand</strong>
+        </a>
+        <div class="c-card reveal">
+          <div class="f-icon" style="--c:#EB7F20">📍</div><small>Address</small><strong>Yakub Ali Master Tower</strong><span class="c-sub">Mawna Chowrasta, Sreepur, Gazipur, Dhaka</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="container contact-grid">
+      <form class="form-card reveal" id="contactForm">
+        <div>
+          <h3>Send a message</h3>
+          <p class="muted">Fill in the form and send it by email or WhatsApp.</p>
+        </div>
+        <div class="form-row">
+          <label>Your name<input class="field" type="text" name="name" required placeholder="Full name" autocomplete="name" /></label>
+          <label>Phone<input class="field" type="tel" name="phone" required placeholder="01XXXXXXXXX" autocomplete="tel" /></label>
+        </div>
+        <label>Message<textarea class="field" name="message" required placeholder="What would you like to order or ask?"></textarea></label>
+        <div class="btn-row">
+          <button type="submit" class="btn btn-primary">Send via Email</button>
+          <button type="button" class="btn btn-whatsapp" id="waForm">Send via WhatsApp</button>
+        </div>
+      </form>
+      <div class="map reveal">
+        <iframe title="Mawna Chowrasta, Sreepur on Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://maps.google.com/maps?q=Mawna%20Chowrasta%2C%20Sreepur%2C%20Gazipur%2C%20Bangladesh&z=15&output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="faq">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Help</p>
+        <h2>Frequently asked questions</h2>
+      </div>
+      <div class="faq reveal">
+        <details open>
+          <summary>How do I place an order?</summary>
+          <p>Add products to your cart and tap “Order on WhatsApp” or “Order on Messenger”. Send us your name, address and phone number and we'll confirm your order.</p>
+        </details>
+        <details>
+          <summary>How long does delivery take?</summary>
+          <p>Inside Gazipur (Sreepur, Mawna and nearby) usually within 24 hours. Everywhere else in Bangladesh takes 2–4 working days.</p>
+        </details>
+        <details>
+          <summary>Do you have cash on delivery?</summary>
+          <p>Yes. You can check the product when it arrives and then pay the delivery person.</p>
+        </details>
+        <details>
+          <summary>Can I exchange the size?</summary>
+          <p>Yes, within 3 days of delivery, as long as the product is unused and has its tags.</p>
+        </details>
+        <details>
+          <summary>Do you take bulk or custom orders?</summary>
+          <p>Yes. Message us with the design, quantity and sizes and we'll send you a quote.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="js/data.js"></script>
+<script src="js/garments.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

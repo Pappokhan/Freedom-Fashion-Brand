@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('ff-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Freedom Fashion Brand — Wear Your Freedom</title>
+  <meta name="description" content="Freedom Fashion Brand — modern clothing brand from Gazipur, Bangladesh. Shop the look, pick from the rail, cash on delivery." />
+  <meta property="og:title" content="Freedom Fashion Brand — Wear Your Freedom" />
+  <meta property="og:image" content="images/logo.svg" />
+  <meta name="theme-color" content="#efeeeb" />
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="home">
+
+<main>
+  <!-- ============ HERO + LOOKS ============ -->
+  <section class="look-hero">
+    <div class="container look-grid">
+      <div class="look-intro">
+        <span class="label">New season — Mawna, Sreepur, Gazipur</span>
+        <h1>Wear your freedom.</h1>
+        <p class="lead">Bold, comfortable everyday clothing from Freedom Fashion Brand. Premium fabric, honest prices, delivered to your door with cash on delivery.</p>
+        <div class="btn-row">
+          <a href="shop.html" class="btn btn-accent">Shop now</a>
+          <a href="#" class="btn btn-line js-messenger" target="_blank" rel="noopener">Order on Messenger</a>
+        </div>
+        <ul class="hero-facts">
+          <li><strong>COD</strong><span>Pay on delivery</span></li>
+          <li><strong>1–4 days</strong><span>Delivery</span></li>
+          <li><strong>3 days</strong><span>Easy exchange</span></li>
+        </ul>
+      </div>
+      <div class="look-wrap">
+        <div class="look-stage" id="lookStage"></div>
+        <div class="look-controls">
+          <button class="round-btn" id="lookPrev" aria-label="Previous look"><svg viewBox="0 0 24 24" class="ico"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <span class="label" id="lookCount">Look 01 / 04</span>
+          <button class="round-btn" id="lookNext" aria-label="Next look"><svg viewBox="0 0 24 24" class="ico"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>Cash on delivery all over Bangladesh</span><i>—</i><span>New winter pieces on the rail</span><i>—</i><span>Order on Messenger or WhatsApp</span><i>—</i><span>3-day easy exchange</span><i>—</i>
+      <span>Cash on delivery all over Bangladesh</span><i>—</i><span>New winter pieces on the rail</span><i>—</i><span>Order on Messenger or WhatsApp</span><i>—</i><span>3-day easy exchange</span><i>—</i>
+    </div>
+  </div>
+
+  <!-- ============ COLLECTIONS ============ -->
+  <section class="section" id="collections">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="label">Collections</span>
+        <h2>Find your style</h2>
+        <p>Four collections, one attitude. Pick a category to start shopping.</p>
+      </div>
+      <div class="grid grid-4" id="collectionsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============ THE RAIL ============ -->
+  <section class="rail" id="rail">
+    <div class="container rail-head">
+      <span class="label">Freedom Fashion Brand — The Rail</span>
+      <span class="label">Tap a piece to take it off the rail</span>
+    </div>
+    <div class="rail-line-wrap">
+      <div class="rail-line"></div>
+      <div class="rail-track" id="railTrack"></div>
+    </div>
+    <div class="container rail-detail" id="railDetail" hidden></div>
+    <div class="container rail-foot">
+      <h2 class="rail-title">The Rail</h2>
+      <p class="label">Hand-picked pieces from this season.<br />Pick one, choose your size, add it to your bag.<br />We deliver to your door — pay when it arrives.</p>
+    </div>
+  </section>
+
+  <!-- ============ NEW IN ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head split reveal">
+        <div>
+          <span class="label">New in</span>
+          <h2>This week's arrivals</h2>
+        </div>
+        <a href="shop.html" class="btn btn-line btn-sm">View all</a>
+      </div>
+      <div class="grid grid-products" id="featured"></div>
+    </div>
+  </section>
+
+  <!-- ============ STORY ============ -->
+  <section class="section section-alt">
+    <div class="container split">
+      <div class="split-media reveal"><img src="images/logo.svg" alt="Freedom Fashion Brand logo" /></div>
+      <div class="split-text reveal">
+        <span class="label">Our story</span>
+        <h2>Born in Gazipur.<br />Made for everyone.</h2>
+        <p>Freedom Fashion Brand started with a simple idea: great clothes shouldn't cost a fortune. Every piece is designed to feel good, look sharp and give you the freedom to be yourself.</p>
+        <div class="btn-row"><a href="about.html" class="btn btn-dark">Read our story</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICE ============ -->
+  <section class="section">
+    <div class="container grid grid-4 numbered">
+      <div class="feature reveal"><h4>Fast delivery</h4><p>Gazipur in 24 hours, all over Bangladesh in 2–4 days.</p></div>
+      <div class="feature reveal"><h4>Cash on delivery</h4><p>Check your product first, then pay.</p></div>
+      <div class="feature reveal"><h4>Easy exchange</h4><p>Wrong size? Exchange within 3 days.</p></div>
+      <div class="feature reveal"><h4>Premium fabric</h4><p>Soft, breathable cotton that lasts.</p></div>
+    </div>
+  </section>
+
+  <!-- ============ REVIEWS ============ -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="label">Reviews</span>
+        <h2>Loved by customers</h2>
+      </div>
+      <div class="grid grid-3">
+        <blockquote class="review reveal">
+          <div class="stars">★★★★★</div>
+          <p>“Fabric quality is excellent and the fitting is perfect. Delivery was fast too.”</p>
+          <cite>Rahim — Dhaka</cite>
+        </blockquote>
+        <blockquote class="review reveal">
+          <div class="stars">★★★★★</div>
+          <p>“Bought a panjabi for Eid and everyone asked where I got it. Will order again!”</p>
+          <cite>Sakib — Gazipur</cite>
+        </blockquote>
+        <blockquote class="review reveal">
+          <div class="stars">★★★★★</div>
+          <p>“Ordering on Messenger was super easy and they replied within minutes.”</p>
+          <cite>Nusrat — Chattogram</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-band reveal">
+        <div>
+          <span class="label">Order in one minute</span>
+          <h2>Message us. We'll do the rest.</h2>
+          <p>Send us a message on Messenger or WhatsApp. We'll confirm your size and deliver to your door.</p>
+        </div>
+        <div class="btn-row">
+          <a href="#" class="btn btn-accent js-messenger" target="_blank" rel="noopener">Messenger</a>
+          <a href="https://wa.me/8801318564822" class="btn btn-line-light" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="js/data.js"></script>
+<script src="js/garments.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
